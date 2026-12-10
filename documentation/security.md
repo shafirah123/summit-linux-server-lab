@@ -3,7 +3,8 @@
 
 ## Overview
 
-Security measures had been implemented to protect the Ubuntu server from unauthorized access, insecure connections, and potential threats.
+During this project, I encountered several technical issues while configuring the Linux server. This document explains the problems, how I identified their causes, and the steps I took to resolve them.
+
 
 ## 1. User Access Control
 
