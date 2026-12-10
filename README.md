@@ -151,7 +151,7 @@ Each department was assigned a Linux security group and a restricted directory t
 
 - [Server Architecture](documentation/server-architecture.md)
 - [Implementation](documentation/implementation.md)
-- [Security Hardening](documentation/security-hardening.md)
+- [Security Hardening](documentation/security.md)
 - [Troubleshooting](documentation/troubleshooting.md)
 
 ## Scripts and Configurations
