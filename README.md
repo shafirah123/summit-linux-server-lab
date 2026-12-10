@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-Summit Administration is a virtual corporate Linux server environment designed to demonstrate practical system administration, security resilience, access management, system monitoring, and backup automation.
+Summit Administration is a virtual corporate Linux server environment designed to demonstrate practical system administration, security, access management, system monitoring, and backup automation.
 
 The project replicates a small business IT infrastructure consisting of five departments and ten employee accounts. The environment was configured, secured, monitored, and tested using Ubuntu Server.
 
