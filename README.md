@@ -1,11 +1,12 @@
 
-# Summit Administration | Linux Server Administration & Security Hardening
+# Summit Administration | Linux Server Lab
 
 ## Project Overview
 
-Summit Administration is a virtual corporate Linux server environment designed to demonstrate practical system administration, security, access management, system monitoring, and backup automation.
+Summit Administration is a personal Linux server lab created to develop hands-on experience with Linux system administration, security, and automation.
 
-The project replicates a small business IT infrastructure consisting of five departments and ten employee accounts. The environment was configured, secured, monitored, and tested using Ubuntu Server.
+Using Ubuntu Server and UTM, I built a simulated business environment with five departments and ten employee accounts. I configured user permissions, secure remote access, firewall protection, system monitoring, and automated backups.
+
 
 ## Project Objectives
 
